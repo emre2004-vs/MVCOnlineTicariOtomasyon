@@ -1,0 +1,24 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.Mvc;
+
+namespace MVCOnlineTicariOtomasyon.Controllers
+{
+    public class KategoriController : Controller
+    {
+        // GET: Kategori
+        public ActionResult Index()
+        {
+            return View();
+        }
+        public int Butunkategorigetir(int a)
+        {
+            int b = a + 5;
+
+            return b;
+        }
+    }
+    
+}
